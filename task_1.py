@@ -1,7 +1,7 @@
 def max_min_value(arr: list) -> tuple:
 
     if not arr:
-        raise ValueError("Список не может быть пустым")
+        raise ValueError("Список не може бути порожнім")
 
     if len(arr) == 1:
         return arr[0], arr[0]
